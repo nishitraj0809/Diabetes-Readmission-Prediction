@@ -1,0 +1,84 @@
+  encounter_id        patient_nbr               race              gender      
+ Min.   :    12522   Min.   :      135   Length   :101766   Length   :101766  
+ 1st Qu.: 84961194   1st Qu.: 23413221   N.unique :     5   N.unique :     3  
+ Median :152388987   Median : 45505143   N.blank  :     0   N.blank  :     0  
+ Mean   :165201646   Mean   : 54330401   Min.nchar:     5   Min.nchar:     4  
+ 3rd Qu.:230270888   3rd Qu.: 87545950   Max.nchar:    15   Max.nchar:    15  
+ Max.   :443867222   Max.   :189502619   NAs      :  2273                     
+        age         admission_type_id discharge_disposition_id admission_source_id
+ Length   :101766   Min.   :1.000     Min.   : 1.000           Min.   : 1.000     
+ N.unique :    10   1st Qu.:1.000     1st Qu.: 1.000           1st Qu.: 1.000     
+ N.blank  :     0   Median :1.000     Median : 1.000           Median : 7.000     
+ Min.nchar:     6   Mean   :2.024     Mean   : 3.716           Mean   : 5.754     
+ Max.nchar:     8   3rd Qu.:3.000     3rd Qu.: 4.000           3rd Qu.: 7.000     
+                    Max.   :8.000     Max.   :28.000           Max.   :25.000     
+ time_in_hospital     payer_code     medical_specialty  num_lab_procedures num_procedures
+ Min.   : 1.000   Length   :101766   Length   :101766   Min.   :  1.0      Min.   :0.00  
+ 1st Qu.: 2.000   N.unique :    17   N.unique :    72   1st Qu.: 31.0      1st Qu.:0.00  
+ Median : 4.000   N.blank  :     0   N.blank  :     0   Median : 44.0      Median :1.00  
+ Mean   : 4.396   Min.nchar:     2   Min.nchar:     6   Mean   : 43.1      Mean   :1.34  
+ 3rd Qu.: 6.000   Max.nchar:     2   Max.nchar:    36   3rd Qu.: 57.0      3rd Qu.:2.00  
+ Max.   :14.000   NAs      : 40256   NAs      : 49949   Max.   :132.0      Max.   :6.00  
+ num_medications number_outpatient number_emergency  number_inpatient        diag_1      
+ Min.   : 1.00   Min.   : 0.0000   Min.   : 0.0000   Min.   : 0.0000   Length   :101766  
+ 1st Qu.:10.00   1st Qu.: 0.0000   1st Qu.: 0.0000   1st Qu.: 0.0000   N.unique :   716  
+ Median :15.00   Median : 0.0000   Median : 0.0000   Median : 0.0000   N.blank  :     0  
+ Mean   :16.02   Mean   : 0.3694   Mean   : 0.1978   Mean   : 0.6356   Min.nchar:     1  
+ 3rd Qu.:20.00   3rd Qu.: 0.0000   3rd Qu.: 0.0000   3rd Qu.: 1.0000   Max.nchar:     6  
+ Max.   :81.00   Max.   :42.0000   Max.   :76.0000   Max.   :21.0000   NAs      :    21  
+       diag_2             diag_3       number_diagnoses   max_glu_serum        a1cresult     
+ Length   :101766   Length   :101766   Min.   : 1.000   Length   :101766   Length   :101766  
+ N.unique :   748   N.unique :   789   1st Qu.: 6.000   N.unique :     4   N.unique :     4  
+ N.blank  :     0   N.blank  :     0   Median : 8.000   N.blank  :     0   N.blank  :     0  
+ Min.nchar:     1   Min.nchar:     1   Mean   : 7.423   Min.nchar:     4   Min.nchar:     2  
+ Max.nchar:     6   Max.nchar:     6   3rd Qu.: 9.000   Max.nchar:     4   Max.nchar:     4  
+ NAs      :   358   NAs      :  1423   Max.   :16.000                                        
+     metformin         repaglinide        nateglinide       chlorpropamide  
+ Length   :101766   Length   :101766   Length   :101766   Length   :101766  
+ N.unique :     4   N.unique :     4   N.unique :     4   N.unique :     4  
+ N.blank  :     0   N.blank  :     0   N.blank  :     0   N.blank  :     0  
+ Min.nchar:     2   Min.nchar:     2   Min.nchar:     2   Min.nchar:     2  
+ Max.nchar:     6   Max.nchar:     6   Max.nchar:     6   Max.nchar:     6  
+                                                                            
+    glimepiride       acetohexamide        glipizide          glyburide     
+ Length   :101766   Length   :101766   Length   :101766   Length   :101766  
+ N.unique :     4   N.unique :     2   N.unique :     4   N.unique :     4  
+ N.blank  :     0   N.blank  :     0   N.blank  :     0   N.blank  :     0  
+ Min.nchar:     2   Min.nchar:     2   Min.nchar:     2   Min.nchar:     2  
+ Max.nchar:     6   Max.nchar:     6   Max.nchar:     6   Max.nchar:     6  
+                                                                            
+    tolbutamide        pioglitazone      rosiglitazone         acarbose     
+ Length   :101766   Length   :101766   Length   :101766   Length   :101766  
+ N.unique :     2   N.unique :     4   N.unique :     4   N.unique :     4  
+ N.blank  :     0   N.blank  :     0   N.blank  :     0   N.blank  :     0  
+ Min.nchar:     2   Min.nchar:     2   Min.nchar:     2   Min.nchar:     2  
+ Max.nchar:     6   Max.nchar:     6   Max.nchar:     6   Max.nchar:     6  
+                                                                            
+      miglitol         troglitazone        tolazamide          examide      
+ Length   :101766   Length   :101766   Length   :101766   Length   :101766  
+ N.unique :     4   N.unique :     2   N.unique :     3   N.unique :     1  
+ N.blank  :     0   N.blank  :     0   N.blank  :     0   N.blank  :     0  
+ Min.nchar:     2   Min.nchar:     2   Min.nchar:     2   Min.nchar:     2  
+ Max.nchar:     6   Max.nchar:     6   Max.nchar:     6   Max.nchar:     2  
+                                                                            
+    citoglipton          insulin       glyburide_metformin glipizide_metformin
+ Length   :101766   Length   :101766   Length   :101766    Length   :101766   
+ N.unique :     1   N.unique :     4   N.unique :     4    N.unique :     2   
+ N.blank  :     0   N.blank  :     0   N.blank  :     0    N.blank  :     0   
+ Min.nchar:     2   Min.nchar:     2   Min.nchar:     2    Min.nchar:     2   
+ Max.nchar:     2   Max.nchar:     6   Max.nchar:     6    Max.nchar:     6   
+                                                                              
+ glimepiride_pioglitazone metformin_rosiglitazone metformin_pioglitazone       change      
+ Length   :101766         Length   :101766        Length   :101766       Length   :101766  
+ N.unique :     2         N.unique :     2        N.unique :     2       N.unique :     2  
+ N.blank  :     0         N.blank  :     0        N.blank  :     0       N.blank  :     0  
+ Min.nchar:     2         Min.nchar:     2        Min.nchar:     2       Min.nchar:     2  
+ Max.nchar:     6         Max.nchar:     6        Max.nchar:     6       Max.nchar:     2  
+                                                                                           
+    diabetes_med        readmitted     readmitted_binary 
+ Length   :101766   Length   :101766   Length   :101766  
+ N.unique :     2   N.unique :     3   N.unique :     2  
+ N.blank  :     0   N.blank  :     0   N.blank  :     0  
+ Min.nchar:     2   Min.nchar:     2   Min.nchar:     2  
+ Max.nchar:     3   Max.nchar:     3   Max.nchar:     3  
+                                                         

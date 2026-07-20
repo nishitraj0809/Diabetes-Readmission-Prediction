@@ -1,0 +1,25 @@
+Metric,Value,Model
+Accuracy,0.8881682389937107,Logistic Regression
+Kappa,0.01894020983228655,Logistic Regression
+Sensitivity,0.01276970497578159,Logistic Regression
+Specificity,0.998119573032465,Logistic Regression
+Precision,0.4603174603174596,Logistic Regression
+Recall,0.01276970497578159,Logistic Regression
+F1,0.02485004284490145,Logistic Regression
+AUC,0.6499886719946648,Logistic Regression
+Accuracy,0.8884139150943396,Decision Tree
+Kappa,0,Decision Tree
+Sensitivity,0,Decision Tree
+Specificity,1,Decision Tree
+Precision,NA,Decision Tree
+Recall,0,Decision Tree
+F1,NA,Decision Tree
+AUC,0.5,Decision Tree
+Accuracy,0.8884630503144654,Random Forest
+Kappa,0.01226573374723197,Random Forest
+Sensitivity,0.00792602377807133,Random Forest
+Specificity,0.9990597865162324,Random Forest
+Precision,0.5142857142857135,Random Forest
+Recall,0.00792602377807133,Random Forest
+F1,0.01561144839549002,Random Forest
+AUC,0.6596911457032326,Random Forest

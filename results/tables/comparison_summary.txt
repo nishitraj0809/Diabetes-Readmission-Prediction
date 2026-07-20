@@ -1,0 +1,17 @@
+=================================================
+MODEL COMPARISON SUMMARY
+=================================================
+
+# A tibble: 3 × 9
+  Model               Accuracy  Kappa Sensitivity Specificity Precision  Recall      F1   AUC
+  <chr>                  <dbl>  <dbl>       <dbl>       <dbl>     <dbl>   <dbl>   <dbl> <dbl>
+1 Logistic Regression    0.888 0.0189     0.0128        0.998     0.460 0.0128   0.0249 0.650
+2 Decision Tree          0.888 0          0             1        NA     0       NA      0.5  
+3 Random Forest          0.888 0.0123     0.00793       0.999     0.514 0.00793  0.0156 0.660
+
+Best Performing Model:
+
+# A tibble: 1 × 9
+  Model         Accuracy  Kappa Sensitivity Specificity Precision  Recall     F1   AUC
+  <chr>            <dbl>  <dbl>       <dbl>       <dbl>     <dbl>   <dbl>  <dbl> <dbl>
+1 Random Forest    0.888 0.0123     0.00793       0.999     0.514 0.00793 0.0156 0.660
